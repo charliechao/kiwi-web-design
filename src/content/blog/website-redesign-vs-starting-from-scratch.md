@@ -24,6 +24,8 @@ The cheapest-looking option is not always the least expensive one. A cosmetic re
 
 At Kiwi Web Design, we start with an audit rather than assuming every old website needs to be replaced. The decision comes down to what can be safely kept, what is blocking customers, and how much risk sits inside the current platform.
 
+Kiwi Web Design contributed to <a href="https://www.goodfirms.co/resources/website-redesign-statistics" rel="nofollow">GoodFirms' Website Redesign Statistics 2027</a>, which explores why businesses redesign their websites and the practical challenges involved. The findings draw on an international survey of web design and development professionals, so they provide useful context rather than a specifically New Zealand benchmark.
+
 ## First, define the two options
 
 People often use "redesign" and "rebuild" interchangeably. For this guide:
