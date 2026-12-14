@@ -11,6 +11,20 @@ import aboutImg from '../assets/general/about.jpg';
 import about3Img from '../assets/general/about3.jpg';
 import aucklandCBDImg from '../assets/general/Auckland-CBD.jpg';
 
+const title = "Affordable SEO Auckland & NZ for Small Businesses | Kiwi Web Design";
+const description = "Auckland-based SEO for small businesses across New Zealand. Get a free audit and a tailored monthly quote for local, technical and AI SEO. No lock-in contracts.";
+
+const faqs = [
+  { q: "How much does SEO cost for a small business in Auckland?", a: "We start with a free SEO audit and give you a custom monthly quote. The price depends on the condition of your site, the areas you serve and how much work your pages need. You'll see what the monthly fee covers before you decide." },
+  { q: "What can I do on a smaller SEO budget?", a: "Focus on the work most likely to help customers find you. For example, if you run a local business, we might correct your Google Business Profile and improve the pages for your most important services before writing new content." },
+  { q: "What does an Auckland SEO agency actually do?", a: "We check how people find your business, fix technical problems and improve the pages that answer their questions. Each month, we report on the work completed, search visibility, website visits and tracked enquiries." },
+  { q: "Do I have to sign a long-term contract?", a: "No. All three SEO packages run month to month. You can cancel at any time." },
+  { q: "Do you work with small businesses outside Auckland?", a: "Yes. We're based in Grey Lynn, Auckland, and work with small businesses across New Zealand. We can meet in person in Auckland or online wherever you're based." },
+  { q: "What is AI SEO, and how does it fit with local SEO?", a: "Local SEO helps people find your business in the places you serve. AI SEO focuses on making your expertise clear to people and search tools. For example, a service page can explain where you work, answer common questions and show examples from your own projects. No one can guarantee an AI citation." },
+  { q: "How long does SEO take to show results?", a: "Plan for months rather than days. How quickly things change depends on your starting point, your competition and the work involved. We track whether more people see your pages, click through and get in touch." },
+  { q: "Do I need SEO if I'm already running Google Ads?", a: "Not necessarily. <a href=\"/google-ads/\">Google Ads</a> pays for visibility while your campaign runs. SEO helps customers find your website through unpaid search results. We can review either channel separately or look at how they work together." },
+];
+
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -18,8 +32,8 @@ const schema = {
       "@type": "WebPage",
       "@id": "https://www.kiwiwebdesign.co.nz/affordable-seo-auckland/",
       "url": "https://www.kiwiwebdesign.co.nz/affordable-seo-auckland/",
-      "name": "SEO Auckland | Affordable SEO, No Lock-In | Kiwi Web Design",
-      "description": "SEO Auckland for small businesses that want to rank. Local SEO & Google Business Profile work that ranks, no lock-in contracts. Free audit, direct with Charlie.",
+      "name": title,
+      "description": description,
       "inLanguage": "en-NZ",
       "isPartOf": { "@id": "https://www.kiwiwebdesign.co.nz/#website" },
       "about": { "@id": "https://www.kiwiwebdesign.co.nz/#organization" },
@@ -69,10 +83,10 @@ const schema = {
     {
       "@type": "Service",
       "@id": "https://www.kiwiwebdesign.co.nz/affordable-seo-auckland/#service",
-      "name": "SEO Auckland",
+      "name": "Affordable SEO for small businesses in Auckland and across New Zealand",
       "serviceType": "SEO Agency Services",
       "category": "Digital Marketing",
-      "description": "Affordable SEO Auckland services for small businesses. Local SEO, Google Business Profile optimisation, on-page SEO, technical SEO, content, and monthly reporting with no lock-in contracts.",
+      "description": "Local, technical, on-page and AI SEO for small businesses in Auckland and across New Zealand. Free audit, custom monthly quote and no lock-in contracts.",
       "provider": { "@id": "https://www.kiwiwebdesign.co.nz/#organization" },
       "areaServed": [
         { "@type": "City", "name": "Auckland" },
@@ -82,43 +96,11 @@ const schema = {
     },
     {
       "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What does affordable SEO actually mean in Auckland?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Affordable SEO in Auckland means getting the work that actually moves rankings, local SEO, Google Business Profile, on-page optimisation, technical fixes, and reporting, without the big-agency overhead of account managers, pitch decks, and bloated retainers. Every engagement starts with a free audit so we can scope work and pricing to your situation, with no lock-in contracts." }
-        },
-        {
-          "@type": "Question",
-          "name": "How much should a small business pay for SEO in Auckland?",
-          "acceptedAnswer": { "@type": "Answer", "text": "It varies by competition. Low-competition suburbs and niches need less ongoing investment to show real movement, while competitive industries like legal, finance, or medical typically need more sustained investment to compete. Every engagement starts with a free audit so we can quote based on your actual situation, not a generic price list." }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I get real SEO results on a smaller budget in Auckland?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes, in less competitive niches and suburban markets, a modest, focused budget is enough to establish strong Google visibility. We focus that budget on the highest-impact activities: Google Business Profile optimisation, local citations, and on-page fixes for your top 5 pages. As results build, many clients scale up to a bigger package." }
-        },
-        {
-          "@type": "Question",
-          "name": "What's the difference between cheap SEO and affordable SEO?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Cheap SEO uses shortcuts, spam links, keyword stuffing, and overseas content farms, that can get your site penalised. Affordable SEO delivers the same legitimate work as expensive agencies (local citations, GBP optimisation, technical fixes, real content) at a lower cost because there's no big-agency overhead. Kiwi Web Design keeps overheads low by working directly with clients, no account managers, no middlemen." }
-        },
-        {
-          "@type": "Question",
-          "name": "How long before affordable SEO starts showing results in Auckland?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Most Auckland businesses see early movement within 2–3 months, with meaningful results over 6–12 months. SEO compounds over time, the work done in month one builds on itself. Starting with Google Business Profile optimisation often shows quicker wins (4–8 weeks) in local search results." }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need SEO if I'm already running Google Ads?",
-          "acceptedAnswer": { "@type": "Answer", "text": "They serve different purposes. Google Ads stops the moment you stop paying. Affordable SEO in Auckland builds organic visibility that earns free clicks over time. Most growing businesses benefit from both, Ads for immediate leads while SEO builds long-term visibility." }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you work with businesses outside Auckland?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Kiwi Web Design is Auckland-based but works with businesses across New Zealand. Our local SEO expertise is strongest for Auckland, but our technical and content SEO applies everywhere in NZ." }
-        }
-      ]
+      "mainEntity": faqs.map(({ q, a }) => ({
+        "@type": "Question",
+        "name": q,
+        "acceptedAnswer": { "@type": "Answer", "text": a },
+      }))
     }
   ]
 };
@@ -127,9 +109,9 @@ const seoServices = [
   {
     icon: "📍",
     title: "Local SEO Auckland",
-    desc: "Dominate Google Maps and the local 3-Pack. We optimise your Google Business Profile, build local citations, and target the geo-specific keywords your customers are actually searching.",
+    desc: "We check your Google Business Profile, directory listings and service areas so people searching nearby can find the right location, phone number and services.",
     items: ["Google Business Profile optimisation", "Local citations & directory listings", "Map pack ranking", "Geo-targeted keyword strategy"],
-    href: "/google-business-profile-guide-for-auckland-businesses/",
+    href: "/local-seo-for-auckland-small-businesses/",
   },
   {
     icon: "⚙️",
@@ -170,19 +152,9 @@ const seoServices = [
 
 const process = [
   { step: "1", title: "Free SEO Audit", desc: "We review your rankings, site health, keyword gaps, and competitor landscape. No cost, no obligation, no sales pressure." },
-  { step: "2", title: "Custom Strategy", desc: "A tailored plan focused on the keywords that bring qualified leads. We recommend the right package for your budget and competition." },
-  { step: "3", title: "Implementation", desc: "Technical fixes, content, local signals, and link building, executed systematically each month against a clear priority list." },
+  { step: "2", title: "Plan & Quote", desc: "We agree on your priorities and give you a monthly quote that sets out the work, the cost and how we'll measure progress." },
+  { step: "3", title: "Implementation", desc: "We work through the agreed priorities, from technical fixes and local listings to new content and relevant links." },
   { step: "4", title: "Monthly Reporting", desc: "Readable reports showing where rankings are moving, what we did, and what's next. You always know what you're paying for." },
-];
-
-const faqs = [
-  { q: "What does affordable SEO actually mean in Auckland?", a: "Affordable SEO in Auckland means getting the work that actually moves rankings, local SEO, Google Business Profile, on-page optimisation, technical fixes, and reporting, without big-agency overhead. Every engagement starts with a free audit so we can scope work and pricing to your situation, with no lock-in contracts." },
-  { q: "How much should a small business pay for SEO in Auckland?", a: "It varies by competition. Low-competition suburbs and niches need less ongoing investment to show real movement, while high-competition industries like legal, finance, or medical typically need more sustained investment to compete. Every engagement starts with a free audit so we can quote based on your actual competition, not a generic price list." },
-  { q: "Can I get real SEO results on a smaller budget?", a: "Yes, in less competitive niches and suburban markets, a modest, focused budget is enough to establish strong Google visibility. We focus that budget on the highest-impact work: Google Business Profile optimisation, local citations, and on-page fixes for your top 5 pages." },
-  { q: "What's the difference between cheap SEO and affordable SEO?", a: "Cheap SEO uses shortcuts, spam links, keyword stuffing, offshore content farms, that can get your site penalised. Affordable SEO delivers the same legitimate work as expensive agencies at lower cost because there's no big-agency overhead. We keep overheads low by working directly with clients, no account managers, no middlemen." },
-  { q: "What does an Auckland SEO agency actually do?", a: "A good Auckland SEO agency handles the work that improves both visibility and conversion: keyword targeting, Google Business Profile optimisation, on-page improvements, technical fixes, content strategy, internal linking, and reporting tied to real enquiries." },
-  { q: "How long before affordable SEO shows results in Auckland?", a: "Most Auckland businesses see early movement in 2–3 months, with meaningful results over 6–12 months. SEO compounds over time. Google Business Profile optimisation often shows quicker wins (4–8 weeks) in local search." },
-  { q: "Do I need SEO if I'm already running Google Ads?", a: "<a href=\"/google-ads/\">Google Ads</a> stops the moment you stop paying. Affordable SEO in Auckland builds organic visibility that earns free clicks over time. Most businesses benefit from both, Ads for immediate leads, SEO for long-term growth." },
 ];
 
 const faqsLeft = faqs.slice(0, 4);
@@ -190,8 +162,8 @@ const faqsRight = faqs.slice(4);
 ---
 
 <Layout
-  title="SEO Auckland | Affordable SEO, No Lock-In | Kiwi Web Design"
-  description="SEO Auckland for small businesses that want to rank. Local SEO & Google Business Profile work that ranks, no lock-in contracts. Free audit, direct with Charlie."
+  title={title}
+  description={description}
   canonicalURL="https://www.kiwiwebdesign.co.nz/affordable-seo-auckland/"
   schema={schema}
   alternateUrl="https://www.kiwiwebdesign.co.nz/zh/seo-auckland/"
@@ -199,12 +171,12 @@ const faqsRight = faqs.slice(4);
 
   <!-- ① HERO — split layout with Charlie photo -->
   <PageHero
-    eyebrow="SEO Auckland"
-    title="SEO Auckland: affordable SEO services for small Kiwi businesses, no lock-in"
-    subtitle="Big-agency SEO retainers cost far more than most small businesses need to spend. At Kiwi Web Design, we deliver the same results at a fraction of the cost. You work directly with the agency owner, Charlie Chao, and get reporting tied to real enquiries. No fixed contract, no lock-in."
+    eyebrow="SEO Auckland & NZ"
+    title="Affordable SEO for small businesses in Auckland and across New Zealand"
+    subtitle="Work directly with Charlie Chao to help customers find you on Google, Google Maps and in AI search. Start with a free SEO audit, then choose a monthly plan that fits your budget. No lock-in contracts."
     badgeText="Free SEO audit, no obligation"
     ctaPrimary={{ text: "Get a Free SEO Audit", href: "/contact/" }}
-    ctaSecondary={{ text: "See Our Packages", href: "#packages" }}
+    ctaSecondary={{ text: "Compare SEO Packages", href: "#packages" }}
     imgSrc={charlieImg.src}
     imgAlt="HubSpot Academy SEO certification — Charlie Chao, Kiwi Web Design Auckland"
     imgNatural={true}
@@ -215,7 +187,7 @@ const faqsRight = faqs.slice(4);
     <div class="container seo-trust-inner">
       <div class="stt-item">
         <span class="stt-num">Direct</span>
-        <span class="stt-lbl">Work directly with the marketer, no middlemen</span>
+        <span class="stt-lbl">Work with Charlie Chao</span>
       </div>
       <span class="stt-sep" aria-hidden="true"></span>
       <div class="stt-item">
@@ -225,12 +197,12 @@ const faqsRight = faqs.slice(4);
       <span class="stt-sep" aria-hidden="true"></span>
       <div class="stt-item">
         <span class="stt-num">50+</span>
-        <span class="stt-lbl"><a href="https://en.wikipedia.org/wiki/Auckland" target="_blank">Auckland</a> businesses helped</span>
+        <span class="stt-lbl">Auckland businesses helped</span>
       </div>
       <span class="stt-sep" aria-hidden="true"></span>
       <div class="stt-item">
         <span class="stt-num">Grey Lynn</span>
-        <span class="stt-lbl">Auckland-based team</span>
+        <span class="stt-lbl">Auckland-based, serving all of NZ</span>
       </div>
     </div>
   </div>
@@ -238,8 +210,8 @@ const faqsRight = faqs.slice(4);
   <!-- ③ AI SNIPPET — premium callout -->
   <div class="seo-snippet">
     <div class="container seo-snippet-inner">
-      <p class="seo-snippet-label">🔍 What is Kiwi Web Design?</p>
-      <p><strong>Kiwi Web Design</strong> is an <strong>SEO agency in Auckland</strong> providing affordable search engine optimisation that Auckland small businesses can sustain: local SEO, Google Business Profile optimisation, technical SEO, content strategy, and plain-English reporting, with no lock-in contracts and pricing scoped to the size of your business and goals. Based in Grey Lynn, Auckland. Free SEO audit available.</p>
+      <p class="seo-snippet-label">Affordable SEO pricing</p>
+      <p><strong>Kiwi Web Design</strong> is an SEO agency in Grey Lynn, Auckland, working with small businesses across New Zealand. After your <strong>free SEO audit</strong>, Charlie will explain what to fix first and give you a <strong>custom monthly quote</strong>. You can compare the work included in each <a href="#packages">SEO package</a> before you decide.</p>
     </div>
   </div>
 
@@ -248,8 +220,8 @@ const faqsRight = faqs.slice(4);
     <div class="container">
       <SectionHeader
         eyebrow="Affordable vs Cheap SEO"
-        title="Why affordable SEO costs less, without the risk"
-        subtitle="Not all low-cost SEO is the same. Here's how to tell them apart."
+        title="How to compare SEO quotes"
+        subtitle="Ask what the agency will change on your website and how it will report on enquiries."
       />
       <div class="seo-compare-card">
         <div class="scc-left">
@@ -257,7 +229,7 @@ const faqsRight = faqs.slice(4);
           <ul class="scc-list">
             <li>Automated link schemes and spam directories</li>
             <li>Keyword stuffing and thin AI-generated content</li>
-            <li>Offshore packages with no local Auckland knowledge</li>
+            <li>Generic pages that ignore the areas you serve</li>
             <li>Vague dashboards, no reporting tied to actual enquiries</li>
             <li>Risk of a Google penalty that wipes out your rankings</li>
           </ul>
@@ -266,13 +238,13 @@ const faqsRight = faqs.slice(4);
         <div class="scc-right">
                    <p class="scc-heading">✅ Kiwi Web Design</p>
           <ul class="scc-list">
-            <li>Same work as big agencies: GBP, on-page, technical, content</li>
+            <li>Technical fixes, local listings and content based on your audit</li>
             <li>No account-manager layer: you pay for the work, not the overhead</li>
-            <li>Auckland suburb intent and local service-area knowledge</li>
+            <li>Local research for your Auckland suburb or wider NZ market</li>
             <li>Monthly reports tied to actual enquiries, not just screenshots</li>
             <li>No lock-in. Stay because the work is moving, not because you have to.</li>
           </ul>
-          <p class="scc-note">Same quality. Lower cost.</p>
+          <p class="scc-note">A clear monthly quote. No lock-in.</p>
         </div>
       </div>
     </div>
@@ -296,8 +268,8 @@ const faqsRight = faqs.slice(4);
         </div>
       </div>
       <SectionHeader
-        title="Everything your business needs from an SEO campaign to rank and convert"
-        subtitle="From technical fixes to content and local signals: a complete affordable SEO offer for small businesses that want better visibility and better enquiries."
+        title="SEO services for small businesses"
+        subtitle="Your audit helps us decide whether to focus on local searches, technical fixes or the pages your customers visit before they enquire."
       />
       <ServiceGrid items={seoServices} cols={3} />
     </div>
@@ -306,7 +278,7 @@ const faqsRight = faqs.slice(4);
   <!-- ⑥ RESULTS STRIP — dark section with large numbers -->
   <section class="section seo-results-dark">
     <div class="container">
-      <SectionHeader title="SEO campaigns that move Auckland businesses forward" light={true} />
+      <SectionHeader title="How customers find your business online" light={true} />
       <div class="seo-results">
         <div class="seo-result">
           <span class="sr-num">GBP</span>
@@ -327,10 +299,10 @@ const faqsRight = faqs.slice(4);
           <span class="sr-industry">Cleaner quality signals</span>
         </div>
         <div class="seo-result">
-          <span class="sr-num">3–6 mo</span>
+          <span class="sr-num">AI SEO</span>
           <span class="sr-bar" aria-hidden="true"></span>
-          <span class="sr-label">Typical time to meaningful movement</span>
-          <span class="sr-industry">Most Auckland campaigns</span>
+          <span class="sr-label"><a href="/ai-seo-for-auckland-small-businesses/">AI search optimisation</a></span>
+          <span class="sr-industry">Clear answers backed by your experience</span>
         </div>
       </div>
     </div>
@@ -348,7 +320,7 @@ const faqsRight = faqs.slice(4);
           class="seo-pb-img"
         />
         <div class="seo-pb-overlay">
-          <p class="seo-pb-quote">"Most Auckland SEO campaigns see real movement in 3–6 months. We start the work in week one."</p>
+          <p class="seo-pb-quote">Meet Charlie in Auckland or online from anywhere in New Zealand.</p>
           <a href="/contact/" class="seo-pb-cta">Book a Free SEO Audit →</a>
         </div>
       </div>
@@ -386,9 +358,9 @@ const faqsRight = faqs.slice(4);
         </div>
         <div class="seo-about-content">
           <span class="seo-about-badge">Why we're different</span>
-          <h2>Why is our SEO agency more affordable than most in Auckland?</h2>
-          <p>Small businesses like yours don't need a big-agency process with layers of account managers and monthly pitch decks. You need a search engine optimisation partner in Auckland who understands local search intent, fixes the website alongside the keywords, and stays accountable to leads.</p>
-          <p>We keep costs low by staying lean: you work directly with Charlie, not a junior passing messages up the chain. Faster decisions, no miscommunication, and none of the overhead that inflates agency retainers.</p>
+          <h2>Work directly with Charlie in Grey Lynn, Auckland</h2>
+          <p>A Grey Lynn café needs customers to find its opening hours and directions on Google Maps. An online shop that ships nationwide needs shoppers to find the right product and understand delivery costs.</p>
+          <p>Those businesses need different SEO plans. Charlie reviews how customers find you, explains where your website could help them take the next step and quotes for that work.</p>
           <div class="seo-about-pills">
             <span class="seo-pill">Direct access</span>
             <span class="seo-pill">No lock-in</span>
@@ -398,7 +370,7 @@ const faqsRight = faqs.slice(4);
           <ul class="seo-about-list">
             <li>Direct strategy with Charlie Chao, no offshore handoff</li>
             <li>SEO, website fixes, and landing-page improvements under one roof</li>
-            <li>Local Auckland knowledge: GBP, suburb intent, service-area searches</li>
+            <li>Local search research for the towns and suburbs you serve</li>
             <li>Plain-English reporting tied to enquiries, not just ranking screenshots</li>
             <li>No lock-in contracts. Stay because the work is moving.</li>
           </ul>
@@ -412,15 +384,15 @@ const faqsRight = faqs.slice(4);
   <section class="seo-pricing-section" id="packages">
     <div class="seo-pricing-header">
       <div class="container">
-        <h2 class="sph-title">Packages Built Around Your Goals, No Lock-In</h2>
-        <p class="sph-sub">Every engagement starts with a free audit. Clear monthly scope, quoted to your market. Cancel anytime.</p>
+        <h2 class="sph-title">Compare SEO packages for small businesses</h2>
+        <p class="sph-sub">Each package comes with a custom monthly quote after your free audit. No lock-in contracts. Cancel anytime.</p>
       </div>
     </div>
     <div class="container seo-pricing-body">
       <div class="seo-pkg-grid">
         <div class="seo-pkg">
           <h3>Starter SEO</h3>
-                    <p class="seo-pkg-desc">Ideal for small businesses in less competitive niches wanting to establish Google visibility without a big commitment.</p>
+          <p class="seo-pkg-desc">For local businesses that want to improve their Google Business Profile and up to five key pages.</p>
           <ul class="seo-pkg-list">
             <li>Google Business Profile optimisation</li>
             <li>On-page SEO for up to 5 pages</li>
@@ -432,7 +404,7 @@ const faqsRight = faqs.slice(4);
         <div class="seo-pkg seo-pkg-highlight">
           <span class="seo-pkg-tag">Most Popular</span>
           <h3>Growth SEO</h3>
-                 <p class="seo-pkg-desc">For competitive Auckland markets wanting consistent, compounding lead flow from organic search.</p>
+          <p class="seo-pkg-desc">For small businesses competing in Auckland or across New Zealand that need technical fixes and regular new content.</p>
           <ul class="seo-pkg-list">
             <li>Full technical SEO audit &amp; fixes</li>
             <li>On-page optimisation across all pages</li>
@@ -445,7 +417,7 @@ const faqsRight = faqs.slice(4);
         </div>
         <div class="seo-pkg">
           <h3>Authority SEO</h3>
-                 <p class="seo-pkg-desc">For highly competitive niches (legal, finance, healthcare) where dominating search in your category is the goal.</p>
+          <p class="seo-pkg-desc">For businesses in competitive fields such as law, finance and healthcare that need in-depth content and competitor research.</p>
           <ul class="seo-pkg-list">
             <li>Everything in Growth SEO</li>
             <li>Content strategy &amp; pillar pages</li>
@@ -465,15 +437,15 @@ const faqsRight = faqs.slice(4);
     <div class="seo-team-card">
       <div class="seo-team-stats">
         <p class="seo-team-eyebrow">The team behind your SEO</p>
-        <h2>Data-driven. Auckland-focused. Accountable</h2>
+        <h2>Auckland-based. Working with small businesses across NZ.</h2>
         <div class="seo-team-nums">
           <div class="stn-item">
             <span class="stn-num">50+</span>
             <span class="stn-lbl">NZ client projects</span>
           </div>
           <div class="stn-item">
-            <span class="stn-num">3–6 mo</span>
-            <span class="stn-lbl">Typical time to movement</span>
+            <span class="stn-num">Free</span>
+            <span class="stn-lbl">Initial SEO audit</span>
           </div>
         </div>
         <a href="/contact/" class="seo-team-btn">Start with a Free Audit →</a>
@@ -488,8 +460,8 @@ const faqsRight = faqs.slice(4);
   <section class="section">
     <div class="container">
       <SectionHeader
-        title="Affordable SEO Auckland: Questions Answered"
-        subtitle="Common questions from Auckland small business owners about affordable SEO."
+        title="Small business SEO questions"
+        subtitle="Costs, timing and support for businesses in Auckland and across New Zealand."
       />
       <div class="seo-faq-cols">
         <FAQAccordion items={faqsLeft} title="" maxWidth="100%" />
@@ -562,10 +534,10 @@ const faqsRight = faqs.slice(4);
 
   <CTABanner
     variant="yellow"
-    title="Ready to rank higher and get more enquiries, affordably?"
-    subtitle="Book a free SEO audit. We'll show you exactly what's holding your site back and what an affordable SEO plan would look like. Call 021 039 6580 or request online."
+    title="What should you fix first on your website?"
+    subtitle="Book a free SEO audit with Charlie in Auckland or online anywhere in New Zealand. You'll get clear priorities and a custom monthly quote."
     ctaPrimary={{ text: "Book a Free SEO Audit", href: "/contact/" }}
-    ctaSecondary={{ text: "View All Services", href: "/small-business-website-design-auckland/" }}
+    ctaSecondary={{ text: "Compare SEO Packages", href: "#packages" }}
   />
 
 </Layout>
