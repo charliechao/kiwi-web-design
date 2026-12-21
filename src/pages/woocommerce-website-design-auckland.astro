@@ -28,7 +28,7 @@ const schema = {
       "@id": "https://www.kiwiwebdesign.co.nz/woocommerce-website-design-auckland/",
       "url": "https://www.kiwiwebdesign.co.nz/woocommerce-website-design-auckland/",
       "name": "WooCommerce Website Design Auckland | NZ Online Stores",
-      "description": "Fast, secure WooCommerce stores for Auckland businesses. NZ payments (AfterPay, POLi, Laybuy), shipping & GST set up. Own your store outright, no monthly platform fee. From $3,890 + GST.",
+      "description": "Fast, secure WooCommerce stores for Auckland businesses. NZ payments (AfterPay, POLi), shipping & GST set up. Own your store outright, no monthly platform fee. From $3,890 + GST.",
       "inLanguage": "en-NZ",
       "isPartOf": { "@id": "https://www.kiwiwebdesign.co.nz/#website" },
       "about": { "@id": "https://www.kiwiwebdesign.co.nz/#organization" },
@@ -104,8 +104,8 @@ const services = [
   {
     icon: "💳",
     title: "NZ Payment Setup",
-    desc: "All the payment methods your NZ customers expect, Stripe, PayPal, AfterPay, Laybuy, Zip, POLi, and bank transfer.",
-    items: ["Stripe & PayPal", "AfterPay / Laybuy / Zip", "POLi internet banking", "Manual / bank transfer"],
+    desc: "All the payment methods your NZ customers expect, Stripe, PayPal, AfterPay, POLi, and bank transfer.",
+    items: ["Stripe & PayPal", "AfterPay", "POLi internet banking", "Manual / bank transfer"],
   },
   {
     icon: "📦",
@@ -136,7 +136,7 @@ const services = [
 const nzSetup = [
   { icon: "🏦", label: "Stripe (NZD)", desc: "Card payments in NZD with instant setup" },
   { icon: "💸", label: "AfterPay", desc: "Buy now pay later, popular with NZ shoppers" },
-  { icon: "🏷️", label: "Laybuy", desc: "NZ-founded BNPL, popular for fashion & lifestyle" },
+  { icon: "🏷️", label: "PayPal", desc: "A familiar checkout option for local and overseas buyers" },
   { icon: "🏧", label: "POLi", desc: "Direct bank transfer for customers avoiding card fees" },
   { icon: "📬", label: "NZ Post / CourierPost", desc: "Rate tables for NZ domestic shipping" },
   { icon: "🌏", label: "Rural delivery", desc: "Automatic rural surcharge rules" },
@@ -163,7 +163,7 @@ const process = [
   <PageHero
     eyebrow="WooCommerce Auckland"
     title="WooCommerce stores built for the NZ market"
-    subtitle="Multi-page WooCommerce websites with NZ payment gateways (AfterPay, POLi, Laybuy), NZ shipping rules, GST, and setup for up to 10 products. You own the store outright, no monthly platform fee."
+    subtitle="Multi-page WooCommerce websites with NZ payment gateways (AfterPay, POLi), NZ shipping rules, GST, and setup for up to 10 products. You own the store outright, no monthly platform fee."
     badgeText="From $3,890 + GST"
     ctaPrimary={{ text: "Get a Free Quote", href: "/contact/" }}
     ctaSecondary={{ text: "Compare Platforms", href: "/ecommerce-website-auckland/" }}
@@ -174,8 +174,8 @@ const process = [
   <!-- AI citability snippet -->
   <div class="woo-snippet">
     <div class="container">
-      <p><strong>Kiwi Web Design</strong> builds multi-page WooCommerce stores for Auckland and NZ businesses from <strong>$3,890 + GST</strong>, including setup for up to 10 products. Every store includes NZ payment gateways (Stripe, AfterPay, Laybuy, POLi), NZ shipping rules, GST configuration, and Xero integration. No monthly platform fee, you own the store outright. 5★ Google rating.</p>
-      <p class="woo-meta">Last updated 2 November 2026 · Kiwi Web Design, Grey Lynn, Auckland</p>
+      <p><strong>Kiwi Web Design</strong> builds multi-page WooCommerce stores for Auckland and NZ businesses from <strong>$3,890 + GST</strong>, including setup for up to 10 products. Every store includes NZ payment gateways (Stripe, AfterPay, POLi), NZ shipping rules, GST configuration, and Xero integration. No monthly platform fee, you own the store outright. 5★ Google rating.</p>
+      <p class="woo-meta">Last updated 21 December 2026 · Kiwi Web Design, Grey Lynn, Auckland</p>
     </div>
   </div>
 
@@ -221,15 +221,15 @@ const process = [
         <div class="woo-vs-left">
           <p class="woo-vs-eyebrow">WooCommerce vs Shopify</p>
           <h2>Own your store completely</h2>
-          <p>Shopify charges a monthly platform fee ($49–$399 NZD/month) on top of transaction fees. WooCommerce has no platform fee, you pay for hosting and that's it. Over 3 years, that's a significant saving for a growing store.</p>
+          <p>Shopify charges a monthly platform fee (NZ$65–$669/month for Basic to Advanced, billed monthly) on top of transaction fees. WooCommerce has no platform fee, you pay for hosting and that's it. Over 3 years, that's a significant saving for a growing store.</p>
           <p>Beyond cost, WooCommerce gives you complete control, move hosts, change agencies, extend with any plugin. You're not locked into a proprietary ecosystem.</p>
           <a href="/ecommerce-website-auckland/" class="woo-vs-link">Compare all eCommerce options →</a>
         </div>
         <div class="woo-vs-right">
           <div class="woo-vs-compare">
             {[
-              ["Monthly platform fee", "None", "$49–$399/mo"],
-              ["Transaction fees (own gateway)", "0%", "0.5–2%"],
+              ["Monthly platform fee", "None", "NZ$65–$669/mo"],
+              ["Transaction fees (own gateway)", "0%", "0.6–2%"],
               ["Design flexibility", "Total", "Limited by theme"],
               ["NZ payment options", "All of them", "Shopify Payments + limited"],
               ["Content / SEO capability", "Full WordPress", "Basic"],
