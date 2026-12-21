@@ -114,6 +114,8 @@ const { title, subtitle, ctaPrimary, ctaSecondary, variant = 'dark' } = Astro.pr
   .cta-cream  .cta-btn-secondary:hover { background: rgba(0,0,0,0.05); }
 
   @media (max-width: 680px) {
-    .cta-inner { flex-direction: column; align-items: flex-start; }
+    .cta-inner { flex-direction: column; flex-wrap: nowrap; align-items: flex-start; }
+    .cta-text, .cta-buttons { min-width: 0; max-width: 100%; }
+    .cta-btn-primary, .cta-btn-secondary { white-space: normal; text-align: center; }
   }
 </style>

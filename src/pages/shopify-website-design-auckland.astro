@@ -8,6 +8,8 @@ import CTABanner from '../components/CTABanner.astro';
 import FAQAccordion from '../components/FAQAccordion.astro';
 import heroImg from '../assets/general/shopping-cart-for-eCommerce-1.jpg';
 import Icon from '../components/Icon.astro';
+import { Image } from 'astro:assets';
+import goldwingImg from '../assets/general/goldwing-shopify-store-kiwi-web-design.jpg';
 
 const faqs = [
   { q: "Is Shopify available in New Zealand?", a: "Yes. Shopify is fully available in NZ and Shopify Payments (their built-in payment gateway) now works for NZ merchants, accepting NZD credit and debit cards. You can also add AfterPay and PayPal as additional gateways. See our <a href=\"/ecommerce-website-auckland/\">eCommerce overview</a> to compare all platform options." },
@@ -209,6 +211,22 @@ const process = [
     </div>
   </section>
 
+  <!-- Shopify work -->
+  <section class="section shopify-work">
+    <div class="container shopify-work-grid">
+      <div>
+        <p class="sw-eyebrow">Our Shopify work</p>
+        <h2 class="sw-title">A Shopify store for a New Zealand wholesaler</h2>
+        <p>Goldwing is a family-owned Auckland importer and wholesaler that has supplied New Zealand retailers since 1994. We built their Shopify store.</p>
+        <p>The range covers greeting cards, books, socks, stickers and seasonal lines, and retailers create an account and log in to browse the catalogue.</p>
+        <a href="https://gom.co.nz/" class="sw-link" target="_blank" rel="noopener">Visit the Goldwing store &rarr;</a>
+      </div>
+      <a href="https://gom.co.nz/" target="_blank" rel="noopener" class="sw-shot">
+        <Image src={goldwingImg} alt="Home page of the Goldwing wholesale Shopify store, showing product categories and a colouring book feature" widths={[480, 800, 1200]} sizes="(max-width: 900px) 92vw, 620px" />
+      </a>
+    </div>
+  </section>
+
   <!-- Shopify vs WooCommerce -->
   <section class="section" style="background: var(--kwd-dark);">
     <div class="container">
@@ -295,6 +313,19 @@ const process = [
   .shopify-snippet p { margin: 0; font-size: 0.95rem; line-height: 1.65; color: var(--kwd-dark); }
   .shopify-snippet .shopify-meta { margin-top: 0.6rem; font-size: 0.78rem; color: rgba(44,41,39,0.6); }
 
+  .shopify-work-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 3rem;
+    align-items: center;
+  }
+  .sw-eyebrow { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--kwd-brown); margin: 0 0 0.75rem; }
+  .sw-title { font-size: clamp(1.6rem, 3vw, 2.25rem); line-height: 1.2; color: var(--kwd-dark); margin: 0 0 1rem; }
+  .shopify-work p { line-height: 1.7; color: var(--kwd-dark); margin: 0 0 1rem; }
+  .sw-link { display: inline-block; margin-top: 0.5rem; font-weight: 700; color: var(--kwd-dark); text-decoration: underline; text-underline-offset: 4px; }
+  .sw-shot { display: block; border-radius: 14px; overflow: hidden; border: 1.5px solid rgba(0,0,0,0.1); box-shadow: 0 16px 40px rgba(0,0,0,0.08); }
+  .sw-shot img { display: block; width: 100%; height: auto; }
+
   .shopify-strengths {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -362,6 +393,7 @@ const process = [
   @media (max-width: 900px) {
     .shopify-strengths { grid-template-columns: repeat(2, 1fr); }
     .shopify-compare-grid { grid-template-columns: 1fr; }
+    .shopify-work-grid { grid-template-columns: 1fr; gap: 2rem; }
   }
   @media (max-width: 580px) {
     .shopify-strengths { grid-template-columns: 1fr; }
